@@ -4,7 +4,7 @@
 jayshira
 ```
 
-### `~ $ ls projects --sort=favourite  # repositories`
+### `~ $ ls projects --filter=public --sort=favourite  # repositories`
 
 <table>
 <thead><tr><th align="left">Project</th><th align="left">About</th></tr></thead>
